@@ -1,67 +1,81 @@
-<h1 align="center">Business Designz</h1>
-<p align="center"><b>Design that closes deals at first glance.</b></p>
+# Mahe Technologies Pvt. Ltd.
+
+<h1 align="center">Mahe Technologies Pvt. Ltd.</h1>
+<p align="center"><b>Technology, Creativity & Digital Marketing for Business Growth.</b></p>
 <p align="center">
-  <a href="https://businessdesignz.uk">Website</a> ·
-  <a href="https://businessdesignz.uk/our-work/">Our Work</a> ·
-  <a href="https://businessdesignz.uk/blog">Blog</a> ·
-  <a href="https://businessdesignz.uk/talk-to-us/">Get a Free Quote</a>
+  <a href="https://www.mahetechnologies.in/">Website</a> ·
+  <a href="https://www.behance.net/mahetechnologies">Portfolio</a> ·
+  <a href="https://www.mahetechnologies.in/blog.php">Blog</a>
 </p>
 
 ---
 
-## 👋 About us
-Business Designz is a UK digital agency based in Mildenhall, with 6+ years of
-experience helping businesses grow online through original design,
-development and data-driven marketing.
+## 👋 About Us
 
-## 🛠 What we do
-| Designing | Development | Digital Marketing |
+Mahe Technologies Pvt. Ltd. is an India-based IT and digital solutions company founded in 2016. With over 10 years of industry experience, we help businesses build a strong digital presence through professional web development, creative design, and results-focused digital marketing.
+
+Our dedicated team of developers, designers, and marketing professionals works with clients across the globe to deliver practical, reliable, and business-focused digital solutions.
+
+## 🛠 What We Do
+
+| Web Development | Creative Design | Digital Marketing |
 |---|---|---|
-| Web design | WordPress | SEO |
-| Graphic design | Custom PHP | PPC |
-| Logo design | Ecommerce & Magento | Social media marketing |
-| | Mobile apps | Content writing & CRO |
+| Business websites | Logo design | Search Engine Optimization (SEO) |
+| WordPress development | Brand identity | Google Ads & PPC |
+| E-commerce development | Graphic design | Social media marketing |
+| Custom PHP development | UI/UX design | Content marketing |
+| Shopify & WooCommerce | Marketing creatives | Local SEO |
+| Web applications | Figma design | Online brand promotion |
+| Mobile applications | Print & digital design | |
 
-## 💻 Tech we work with
+## 💻 Technologies & Tools
+
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?logo=wordpress&logoColor=white)
 ![Shopify](https://img.shields.io/badge/Shopify-7AB55C?logo=shopify&logoColor=white)
-![Magento](https://img.shields.io/badge/Magento-EE672F?logo=magento&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?logo=woocommerce&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?logo=laravel&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?logo=figma&logoColor=white)
 
 ## 🚀 Our Work
 
+We have delivered digital projects across multiple industries, helping businesses establish and improve their online presence.
+
 ### 🌐 Web Development & Design
-| Project | Type | Live demo |
+
+| Project | Category | Live Demo |
 |---|---|---|
-| Pet Shop | Ecommerce / WordPress | [View](https://businessdesignz.com/demo/pet_shop/) |
-| Beauty Parlour | Business website | [View](https://businessdesignz.com/demo/beauty_parlour/) |
-| Beauty Clinic | Business website | [View](https://businessdesignz.com/demo/beauty_clinic/) |
-| Car Service | Service website | [View](https://www.businessdesignz.com/demo/car_service/) |
-| Mobile Repair | Service website | [View](https://www.businessdesignz.com/demo/mobile_repair/) |
-| Job Portal | Custom PHP portal | [View](https://www.businessdesignz.com/demo/job_portal/) |
-| Builders | Business website | [View](https://www.businessdesignz.com/demo/builders/#home) |
-| Gym | Business website | [View](https://www.businessdesignz.com/demo/Gym/) |
-| Ecommerce | Online store | [View](https://www.businessdesignz.com/demo/ecommerce/) |
-| Mystical Astrology | Business website | [View](https://businessdesignz.com/demo/mystical_astrology/) |
+| A2Z Tutorials | Education / Tutoring | [View Project](https://www.a2ztutorials.co.uk/) |
+| Fitness Gym | Fitness / Business Website | [View Portfolio](https://www.mahetechnologies.in/) |
+| Simon's Pest Prevention | Service Website | [View Portfolio](https://www.mahetechnologies.in/) |
+| Tint Warriors | Automotive Website | [View Portfolio](https://www.mahetechnologies.in/) |
 
 ### 🎨 Logo & Graphic Design
-Brand identities, logos, posters and social media creatives.
-→ [View the full gallery](https://businessdesignz.uk/our-work/)
 
-### 📈 Digital Marketing
-SEO, Google Business Profile (GMB), PPC and social media campaigns.
-→ [Read client reviews](https://businessdesignz.uk/review/)
+We create professional logos, brand identities, marketing materials, social media graphics, and visual assets that help businesses communicate their brand effectively.
 
-## 🤝 Find us on other platforms
-[![Freelancer](https://img.shields.io/badge/Freelancer-29B2EF?logo=freelancer&logoColor=white)](YOUR_FREELANCER_PROFILE_URL)
-[![Truelancer](https://img.shields.io/badge/Truelancer-1A73E8?logoColor=white)](YOUR_TRUELANCER_PROFILE_URL)
-[![Clutch](https://img.shields.io/badge/Clutch-17313B?logoColor=white)](https://clutch.co/profile/business-designz)
-[![GoodFirms](https://img.shields.io/badge/GoodFirms-0F9D58?logoColor=white)](https://www.goodfirms.co/company/business-designz)
+→ [Explore Our Portfolio](https://www.behance.net/mahetechnologies)
 
-## 📬 Get in touch
-- 🌍 https://businessdesignz.uk
-- ✉️ hello@businessdesignz.com
-- 💼 [LinkedIn](https://www.linkedin.com/company/business-designz-limited/)
-- 📍 Mildenhall, England, UK
+### 📈 Digital Marketing & SEO
+
+Our digital marketing services include SEO, local SEO, Google Business Profile optimisation, PPC advertising, and social media marketing.
+
+We focus on improving online visibility, reaching relevant audiences, and supporting sustainable business growth.
+
+→ [Explore Our Website](https://www.mahetechnologies.in/)
+
+## 📊 Our Experience
+
+- Founded: 2016
+- Industry experience: 10+ years
+- Websites delivered: 200+
+- Logo & graphic design projects: 500+
+- Digital marketing & SEO clients: 250+
+
+## 🤝 Connect With Us
+
+[![Website](https://img.shields.io/badge/Website-Mahe_Technologies-0A66C2)](https://www.ma
